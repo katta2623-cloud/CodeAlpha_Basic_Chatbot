@@ -1,0 +1,23 @@
+BASIC CHATBOT PROJECT REPORT
+
+Title: Rule-Based Chatbot
+
+Description:
+This project implements a simple chatbot using predefined rules.
+The chatbot responds to user inputs such as:
+- hello
+- how are you
+- bye
+
+Tools Used:
+- Python
+
+Algorithm:
+1. Start chatbot.
+2. Take user input.
+3. Compare input using if-elif statements.
+4. Display predefined response.
+5. Exit when user enters 'bye'.
+
+Conclusion:
+The chatbot demonstrates basic conversational interaction using Python.
